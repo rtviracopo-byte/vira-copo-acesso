@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0000FF">
+  <meta name="description" content="Acesso ao aplicativo Vira-Copo — Controle de mensalidades.">
+  <title>Vira-Copo | Acesso ao aplicativo</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icone-atalho-192.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="shell">
+    <img class="logo" src="./assets/icone-principal-512.png" alt="Vira-Copo">
+    <p class="eyebrow">CONTROLE DE MENSALIDADES</p>
+    <h1>Bem-vindo ao Vira-Copo</h1>
+    <p class="intro">Acesse o aplicativo para consultar suas mensalidades e acompanhar suas informações.</p>
+    <a class="primary" href="https://script.google.com/macros/s/AKfycbwrXjMHDSdjqRAtSi3dV014fVHFRuFPDHZ4mlZCzbt-WISVaF0PwQVs-dlIJivwKXig/exec" rel="noopener">Abrir aplicativo</a>
+
+    <section class="install">
+      <h2>Instalar no celular</h2>
+      <div class="instructions">
+        <article>
+          <h3>Android</h3>
+          <ol>
+            <li>Abra esta página no Google Chrome.</li>
+            <li>Toque no menu <strong>⋮</strong> do navegador.</li>
+            <li>Escolha <strong>Instalar app</strong> ou <strong>Adicionar à tela inicial</strong>.</li>
+            <li>Confirme a instalação.</li>
+          </ol>
+        </article>
+        <article>
+          <h3>iPhone</h3>
+          <ol>
+            <li>Abra esta página no Safari.</li>
+            <li>Toque em <strong>Compartilhar</strong>.</li>
+            <li>Selecione <strong>Adicionar à Tela de Início</strong>.</li>
+            <li>Confirme em <strong>Adicionar</strong>.</li>
+          </ol>
+        </article>
+      </div>
+      <p class="note">O atalho instalado abre esta página. Use o botão “Abrir aplicativo” para entrar no sistema de mensalidades.</p>
+    </section>
+    <footer>Vira-Copo · Azul #0000FF · Amarelo #F1E722</footer>
+  </main>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+    }
+  </script>
+</body>
+</html>

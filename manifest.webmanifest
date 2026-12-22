@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Vira-Copo | Controle de mensalidades",
+  "short_name": "Vira-Copo",
+  "description": "Acesso ao aplicativo Vira-Copo.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6ff",
+  "theme_color": "#0000FF",
+  "icons": [
+    {
+      "src": "./assets/icone-atalho-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icone-principal-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
