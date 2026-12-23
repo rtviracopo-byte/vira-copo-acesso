@@ -1,4 +1,4 @@
-const CACHE_NAME = "vira-copo-acesso-v1";
+const CACHE_NAME = "vira-copo-acesso-v2";
 const FILES = ["./", "./index.html", "./styles.css", "./manifest.webmanifest",
   "./assets/icone-atalho-192.png", "./assets/icone-principal-512.png", "./assets/apple-touch-icon.png"];
 self.addEventListener("install", event => {
